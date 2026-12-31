@@ -1,0 +1,10 @@
+{
+  "name": "gopets-opencode",
+  "license": "MIT",
+  "version": "0.3.0",
+  "type": "module",
+  "exports": "./index.mjs",
+  "dependencies": {
+    "@opencode/plugin": "2.0.26"
+  }
+}

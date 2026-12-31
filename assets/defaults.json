@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "animations": {
+    "idle": {
+      "row": 0,
+      "frames": 6,
+      "durationMs": 2800,
+      "iterations": 0
+    },
+    "running-right": {
+      "row": 1,
+      "frames": 8,
+      "durationMs": 1060,
+      "iterations": 0
+    },
+    "running-left": {
+      "row": 2,
+      "frames": 8,
+      "durationMs": 1060,
+      "iterations": 0
+    },
+    "waving": {
+      "row": 3,
+      "frames": 4,
+      "durationMs": 700,
+      "iterations": 2
+    },
+    "jumping": {
+      "row": 4,
+      "frames": 5,
+      "durationMs": 840,
+      "iterations": 2
+    },
+    "failed": {
+      "row": 5,
+      "frames": 8,
+      "durationMs": 1220,
+      "iterations": 2
+    },
+    "waiting": {
+      "row": 6,
+      "frames": 6,
+      "durationMs": 1010,
+      "iterations": 0
+    },
+    "running": {
+      "row": 7,
+      "frames": 6,
+      "durationMs": 820,
+      "iterations": 0
+    },
+    "review": {
+      "row": 8,
+      "frames": 6,
+      "durationMs": 1030,
+      "iterations": 0
+    }
+  },
+  "reactions": {
+    "idle": {
+      "animation": "idle",
+      "group": "idle",
+      "base": true
+    },
+    "thinking": {
+      "animation": "review",
+      "group": "thinking",
+      "base": true
+    },
+    "working": {
+      "animation": "running",
+      "group": "working",
+      "base": true
+    },
+    "editing": {
+      "animation": "running",
+      "group": "working",
+      "base": true
+    },
+    "running": {
+      "animation": "running",
+      "group": "working",
+      "base": true
+    },
+    "testing": {
+      "animation": "waiting",
+      "group": "waiting",
+      "base": true
+    },
+    "waiting": {
+      "animation": "waiting",
+      "group": "waiting",
+      "base": true
+    },
+    "waving": {
+      "animation": "waving",
+      "group": "waving",
+      "base": true
+    },
+    "success": {
+      "animation": "jumping",
+      "group": "success",
+      "base": true
+    },
+    "error": {
+      "animation": "failed",
+      "group": "error",
+      "base": true
+    },
+    "celebrating": {
+      "animation": "jumping",
+      "group": "success",
+      "base": true
+    },
+    "love": {
+      "animation": "waving",
+      "group": "love",
+      "base": true
+    },
+    "studying": {
+      "animation": "review",
+      "group": "studying",
+      "base": true
+    },
+    "sleeping": {
+      "animation": "waiting",
+      "group": "sleeping",
+      "base": true
+    },
+    "bug": {
+      "animation": "failed",
+      "group": "bug",
+      "base": true
+    },
+    "idea": {
+      "animation": "jumping",
+      "group": "idea",
+      "base": true
+    },
+    "coffee": {
+      "animation": "waiting",
+      "group": "coffee",
+      "base": true
+    },
+    "deploy": {
+      "animation": "jumping",
+      "group": "deploy",
+      "base": true
+    },
+    "reading": {
+      "animation": "review",
+      "group": "reading",
+      "base": true
+    },
+    "searching": {
+      "animation": "review",
+      "group": "searching",
+      "base": true
+    },
+    "building": {
+      "animation": "running",
+      "group": "building",
+      "base": true
+    },
+    "focus": {
+      "animation": "running",
+      "group": "focus",
+      "base": true
+    },
+    "stretching": {
+      "animation": "waving",
+      "group": "stretching",
+      "base": true
+    },
+    "dancing": {
+      "animation": "jumping",
+      "group": "dancing",
+      "base": true
+    },
+    "dragging": {
+      "animation": "waiting",
+      "group": "dragging",
+      "base": true
+    }
+  },
+  "voice": {
+    "greeting": "Oi! Eu sou {name}."
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "id": "geodo",
+  "displayName": "Geodo",
+  "description": "Alienzinho de cristal que trabalha junto com o seu agente.",
+  "spritesheetPath": "spritesheet.webp",
+  "spriteVersionNumber": 3,
+  "gazeAnchor": {
+    "x": 0.5,
+    "y": 0.62
+  },
+  "gazeRow": 3,
+  "animations": {
+    "idle": {
+      "row": 0,
+      "frames": 24,
+      "durationMs": 3200,
+      "iterations": 0
+    },
+    "running-right": {
+      "row": 11,
+      "frames": 12,
+      "durationMs": 760,
+      "iterations": 0
+    },
+    "running-left": {
+      "row": 13,
+      "frames": 12,
+      "durationMs": 760,
+      "iterations": 0
+    },
+    "waving": {
+      "row": 15,
+      "frames": 16,
+      "durationMs": 1200,
+      "iterations": 2
+    },
+    "jumping": {
+      "row": 17,
+      "frames": 16,
+      "durationMs": 950,
+      "iterations": 2
+    },
+    "celebrating": {
+      "row": 19,
+      "frames": 24,
+      "durationMs": 1300,
+      "iterations": 3
+    },
+    "failed": {
+      "row": 22,
+      "frames": 16,
+      "durationMs": 1900,
+      "iterations": 2
+    },
+    "waiting": {
+      "row": 24,
+      "frames": 16,
+      "durationMs": 1300,
+      "iterations": 0
+    },
+    "typing": {
+      "row": 26,
+      "frames": 24,
+      "durationMs": 2600,
+      "iterations": 0
+    },
+    "focus": {
+      "row": 29,
+      "frames": 24,
+      "durationMs": 2800,
+      "iterations": 0
+    },
+    "reading": {
+      "row": 32,
+      "frames": 24,
+      "durationMs": 3200,
+      "iterations": 0
+    },
+    "searching": {
+      "row": 35,
+      "frames": 24,
+      "durationMs": 2600,
+      "iterations": 0
+    },
+    "testing": {
+      "row": 38,
+      "frames": 24,
+      "durationMs": 2000,
+      "iterations": 0
+    },
+    "building": {
+      "row": 41,
+      "frames": 24,
+      "durationMs": 1700,
+      "iterations": 0
+    },
+    "thinking": {
+      "row": 44,
+      "frames": 24,
+      "durationMs": 3000,
+      "iterations": 0
+    },
+    "sleeping": {
+      "row": 47,
+      "frames": 24,
+      "durationMs": 3800,
+      "iterations": 0
+    },
+    "coffee": {
+      "row": 50,
+      "frames": 24,
+      "durationMs": 3200,
+      "iterations": 3
+    },
+    "love": {
+      "row": 53,
+      "frames": 16,
+      "durationMs": 1900,
+      "iterations": 3
+    },
+    "idea": {
+      "row": 55,
+      "frames": 16,
+      "durationMs": 1800,
+      "iterations": 2
+    },
+    "stretching": {
+      "row": 57,
+      "frames": 24,
+      "durationMs": 2400,
+      "iterations": 2
+    },
+    "dancing": {
+      "row": 60,
+      "frames": 16,
+      "durationMs": 1100,
+      "iterations": 6
+    },
+    "dragging": {
+      "row": 62,
+      "frames": 12,
+      "durationMs": 900,
+      "iterations": 0
+    }
+  },
+  "reactions": {
+    "idle": {
+      "animation": "idle"
+    },
+    "thinking": {
+      "animation": "thinking"
+    },
+    "working": {
+      "animation": "typing"
+    },
+    "editing": {
+      "animation": "typing"
+    },
+    "running": {
+      "animation": "building"
+    },
+    "building": {
+      "animation": "building"
+    },
+    "reading": {
+      "animation": "reading"
+    },
+    "searching": {
+      "animation": "searching"
+    },
+    "testing": {
+      "animation": "testing"
+    },
+    "waiting": {
+      "animation": "waiting"
+    },
+    "waving": {
+      "animation": "waving"
+    },
+    "success": {
+      "animation": "jumping"
+    },
+    "error": {
+      "animation": "failed"
+    },
+    "celebrating": {
+      "animation": "celebrating"
+    },
+    "love": {
+      "animation": "love"
+    },
+    "studying": {
+      "animation": "reading"
+    },
+    "sleeping": {
+      "animation": "sleeping"
+    },
+    "bug": {
+      "animation": "failed"
+    },
+    "idea": {
+      "animation": "idea"
+    },
+    "coffee": {
+      "animation": "coffee"
+    },
+    "deploy": {
+      "animation": "celebrating"
+    },
+    "focus": {
+      "animation": "focus"
+    },
+    "stretching": {
+      "animation": "stretching"
+    },
+    "dancing": {
+      "animation": "dancing"
+    },
+    "dragging": {
+      "animation": "dragging"
+    }
+  }
+}
